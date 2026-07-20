@@ -1,0 +1,13 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sust-library-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-07-20",
+  "workers_dev": true,
+  "r2_buckets": [
+    {
+      "binding": "SUST_LIBRARY",
+      "bucket_name": "sust-elibrary"
+    }
+  ]
+}
